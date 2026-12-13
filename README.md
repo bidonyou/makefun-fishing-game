@@ -34,6 +34,7 @@ modules, synthesized WebAudio sounds.
 - `game/index.html`, `game/style.css` — the page around the canvas.
 - `game/src/config.js` — species, spots, day phases, shop, tuning.
 - `game/src/fish.js` — what bites where/when, and the tension fight.
+- `game/src/world.js` — sky, water, pier, angler, fish, splashes.
 - `game/src/render.js` — HUD, catch log, shop, cards, meters.
 - `game/src/input.js` — mouse and keyboard.
 - `game/src/main.js` — state machine and game loop.
